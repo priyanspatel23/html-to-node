@@ -1,0 +1,39 @@
+<%- include('../partials/header') %>
+
+<section class="py-90 bg-dark">
+  <div class="container">
+    <div class="row">
+
+      <% if (contacts.length === 0) { %>
+        <div class="col-12 text-center text-white">
+          <h4>No contact data found</h4>
+        </div>
+      <% } %>
+
+      <% contacts.forEach((contact) => { %>
+        <div class="col-12 mb-4">
+          <div class="card shadow h-100">
+            <div class="card-body text-white">
+
+              <h4 class="card-title mb-3">
+                <%= contact.fullname %>
+              </h4>
+
+              <p><strong>Email:</strong> <%= contact.email %></p>
+              <p><strong>Subject:</strong> <%= contact.subject %></p>
+              <p><strong>Message:</strong><br> <%= contact.message %></p>
+
+            </div>
+
+            <div class="card-footer text-muted">
+              <%= new Date(contact.date).toLocaleString() %>
+            </div>
+          </div>
+        </div>
+      <% }) %>
+
+    </div>
+  </div>
+</section>
+
+<%- include('../partials/footer') %>

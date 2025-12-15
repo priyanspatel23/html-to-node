@@ -1,0 +1,66 @@
+<%- include('../partials/header') %>
+    <main>
+        <section class="max-img">
+            <div class="overlay d-flex align-items-center ">
+                <div class="container ">
+                    <div class="row">
+                        <div class="col-lg-12 pb-5 text-center">
+                            <div class="col-6">
+                                <ul class="list-unstyled d-flex justify-content-center">
+                                    <li class=""><a href="../index.html" class="text-decoration-none text-white">Home</a><i
+                                            class="fa-solid fa-chevron-right fa-2xs mx-2" style="color: #ffffff;"></i></li>
+                                    <li class=""><a href="./aboutus.html" class="text-decoration-none text-white">Contact us</a><i class="fa-solid fa-chevron-right fa-2xs mx-2"
+                                            style="color: #ffffff;"></i></li>
+                                </ul>
+                                <a href="./aboutus.html" class="text-decoration-none">
+                                    <h1 class="text-white display-3 fw-bold">Contact Us</h1>
+                                </a>
+                            </div>
+                            <div class="col-6"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-dark py-90">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 d-flex pb-5 flex-wrap">
+                        <div class="col-5 col-12 col-md-6 col-xl-5">
+                            <div class="thar-img"></div>
+                        </div>
+                        <div class="col-7 p-5 img-contact col-12 col-md-6 col-xl-7">
+                            <div class="col-12">
+                                <h2 class="text-danger font-f fw-normal">Contact Us</h2>
+                            </div>
+                            <form action="/contact" method="POST" id="contactForm">
+                                    <div class="col-12 mt-2">
+                                        <label for="name" class="d-flex text-white-50 ps-2 pt-3 ">FULL NAME</label>
+                                        <input type="text" name="fullname" placeholder="Your Name" class=" w-100 border-0 border-bottom  fs-6 text-white">
+                                    </div>
+                                    <div class="col-12 mt-2">
+                                        <label for="email" class="d-flex text-white-50 ps-2 pt-3 ">EMAIL ADDERSS</label>
+                                        <input type="email" name="email" placeholder="Email" class="w-100 border-0 border-bottom  fs-6 text-white">
+                                    </div>
+                                <div class="col-12 mt-2">
+                                    <label for="subject" class="d-flex text-white-50 ps-2 pt-3 ">SUBJECT</label>
+                                    <input type="text" name="subject" placeholder="subject" class="w-100 border-0 border-bottom place fs-6 text-white">
+                                </div>
+                                <div class="col-12 mt-2">
+                                    <label for="message" class="d-flex text-white-50 ps-2 pt-3 ">MESSAGE</label>
+                                    <textarea name="message"  class="w-100 bg-transparent text-white" id="exampleFormControlTextarea1" rows="3"></textarea>
+                                  </div>
+                                <div class="col-12 mt-3">
+                                    <button type="submit" class="btn btn-outline-danger py-3 px-5">Send Message</button>
+
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+    </main>
+
+<%- include('../partials/footer') %>
